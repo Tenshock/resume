@@ -132,6 +132,10 @@ h1 {
   margin-top: 1.25rem;
 }
 
+.summary p + p {
+  margin-top: 0.6em;
+}
+
 .details {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(12rem, 0.43fr);

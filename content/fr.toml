@@ -1,6 +1,16 @@
 title = "Ingénieur logiciel"
 location = "Paris, France"
-summary = "Je conçois des logiciels durables, que les équipes peuvent faire évoluer et maintenir dans le temps. La qualité logicielle et la maîtrise de la dette technique guident mes choix. Je privilégie les pratiques éprouvées, le travail d’équipe, le partage de connaissances et la formation continue."
+summary = '''
+Je suis particulièrement concentré sur l'aspect pérenne des réalisations techniques sur lesquelles j'ai de l'influence, sur leur maintenabilité pour les équipes, actuelles ou futures, amenées à interagir avec celles-ci.
+
+La qualité logicielle et la dette technique sont aux centre de mes préoccupations professionnelles.
+
+Je suis en quête perpétuelle d'apprentissage de bonnes pratiques et façons de réaliser de manière plus efficiente, avec preuves à l'appui.
+
+À mon sens, la communication, le travail en équipe et le partage au sein de la communauté sont des outils clefs, indispensables.
+
+En ce sens, je considère que la formation continue des équipes est un des leviers les plus puissants qui soient
+'''
 download = "Télécharger le CV (PDF)"
 navigation = "Langue du CV"
 experience_heading = "Expérience"
@@ -43,7 +53,9 @@ role = "Ingénieur logiciel système"
 company = "Showroomprivé.com"
 period = "Janv. 2025 – juin 2026"
 context = "Freelance · Bordeaux"
-description = ["Accompagnement des équipes dans l’amélioration continue de leurs pratiques de développement, l’adoption des principes DevOps et le renforcement de leur savoir-faire en software craftsmanship."]
+description = [
+  "Accompagnement des équipes dans l’amélioration continue de leurs pratiques de développement, l’adoption des principes DevOps et le renforcement de leur savoir-faire en software craftsmanship.",
+]
 
 [[experience]]
 role = "Ingénieur logiciel et manager technique"
@@ -60,7 +72,9 @@ role = "Développeur full-stack"
 company = "Moonda"
 period = "Mai 2019 – août 2020"
 context = "CDI · Bordeaux"
-description = ["Conception et développement de SiteBunch, un CMS multisite pour créer et gérer des sites web personnalisables."]
+description = [
+  "Conception et développement de SiteBunch, un CMS multisite pour créer et gérer des sites web personnalisables.",
+]
 
 [[skills]]
 name = "Langages et frameworks"

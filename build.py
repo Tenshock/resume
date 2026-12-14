@@ -63,6 +63,7 @@ def render_education(entries):
 
 def render_page(template, lang, contact):
     content = read_content(lang)
+    summary = content.pop("summary").strip()
     root = "./" if lang == "fr" else "../"
     pdf_name = f"cedric-prezelin-{lang}.pdf"
     fields = {
@@ -72,6 +73,8 @@ def render_page(template, lang, contact):
     }
     return template.substitute(
         fields,
+        description=escape(" ".join(summary.split())),
+        summary="\n        ".join(f"<p>{escape(paragraph)}</p>" for paragraph in summary.split("\n\n")),
         lang=lang,
         root=root,
         fr_url=root,

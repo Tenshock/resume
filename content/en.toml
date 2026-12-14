@@ -1,6 +1,14 @@
 title = "Software Engineer"
 location = "Paris, France"
-summary = "I build software that teams can maintain and evolve over time. Software quality and managing technical debt guide my decisions. I value evidence-based engineering practices, teamwork, knowledge sharing, and ongoing training."
+summary = '''
+I am particularly focused on the long-term sustainability of the technical solutions I help shape, and on ensuring they remain maintainable for current and future teams that will work with them.
+
+Software quality and technical debt are at the heart of my professional concerns.
+
+I am constantly seeking to learn best practices and ways to work more efficiently, backed by evidence.
+
+In my view, communication, teamwork, and sharing within the community are key, indispensable tools. In this sense, I consider the ongoing training of teams to be one of the most powerful levers available.
+'''
 download = "Download résumé (PDF)"
 navigation = "Résumé language"
 experience_heading = "Experience"
@@ -43,7 +51,9 @@ role = "Software Engineer"
 company = "Showroomprivé.com"
 period = "Jan 2025 – Jun 2026"
 context = "Freelance · Bordeaux"
-description = ["Helped development teams improve their engineering practices, adopt DevOps principles, and strengthen their software craftsmanship."]
+description = [
+  "Helped development teams improve their engineering practices, adopt DevOps principles, and strengthen their software craftsmanship.",
+]
 
 [[experience]]
 role = "Software Engineer and Technical Manager"
@@ -60,7 +70,9 @@ role = "Full-stack Developer"
 company = "Moonda"
 period = "May 2019 – Aug 2020"
 context = "Full-time · Bordeaux"
-description = ["Designed and built SiteBunch, a multi-site CMS for creating and managing customizable websites."]
+description = [
+  "Designed and built SiteBunch, a multi-site CMS for creating and managing customizable websites.",
+]
 
 [[skills]]
 name = "Languages and frameworks"
