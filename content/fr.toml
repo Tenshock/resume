@@ -62,24 +62,6 @@ period = "Mai 2019 – août 2020"
 context = "CDI · Bordeaux"
 description = ["Conception et développement de SiteBunch, un CMS multisite pour créer et gérer des sites web personnalisables."]
 
-[[experience]]
-role = "Création d’entreprise"
-company = "Need-IA"
-period = "Oct. 2016 – mars 2019"
-context = "Bordeaux"
-description = ["Création d’un écosystème d’accompagnement de projets en intelligence artificielle en France. Ces actions ont précédé de plus d’un an le rapport Villani."]
-
-[[experience]]
-role = "Auto-entrepreneur"
-company = "Cédric Prezelin"
-period = "Mai 2017 – août 2018"
-context = "Bordeaux"
-highlights = [
-  "Pilotage de projet.",
-  "Développement d’une plateforme interactive de recueil de données de santé en odontologie.",
-  "Analyse de problématiques juridiques liées au RGPD.",
-]
-
 [[skills]]
 name = "Langages et frameworks"
 detail = "Rust, TypeScript, NestJS, Express.js"

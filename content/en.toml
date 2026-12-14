@@ -62,24 +62,6 @@ period = "May 2019 – Aug 2020"
 context = "Full-time · Bordeaux"
 description = ["Designed and built SiteBunch, a multi-site CMS for creating and managing customizable websites."]
 
-[[experience]]
-role = "Entrepreneur"
-company = "Need-IA"
-period = "Oct 2016 – Mar 2019"
-context = "Bordeaux"
-description = ["Built a support network for artificial intelligence projects in France. This work preceded the Villani Report by more than a year."]
-
-[[experience]]
-role = "Self-employed"
-company = "Cédric Prezelin"
-period = "May 2017 – Aug 2018"
-context = "Bordeaux"
-highlights = [
-  "Project management.",
-  "Built an interactive platform for collecting dental health data.",
-  "Analyzed legal issues related to the GDPR.",
-]
-
 [[skills]]
 name = "Languages and frameworks"
 detail = "Rust, TypeScript, NestJS, Express.js"
