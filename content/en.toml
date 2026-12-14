@@ -1,0 +1,127 @@
+title = "Software Engineer"
+location = "Paris, France"
+summary = "I build software that teams can maintain and evolve over time. Software quality and managing technical debt guide my decisions. I value evidence-based engineering practices, teamwork, knowledge sharing, and ongoing training."
+download = "Download résumé (PDF)"
+navigation = "Résumé language"
+experience_heading = "Experience"
+skills_heading = "Skills"
+education_heading = "Education"
+languages_heading = "Languages"
+interests_heading = "Interests"
+interests = ["Street workout", "Nutrition", "Music"]
+
+[[experience]]
+role = "Software Engineer"
+company = "Direction interministérielle du numérique (DINUM)"
+period = "Jul 2026 – present"
+context = "Freelance · Paris, remote"
+description = [
+  "Software engineering in ANSSI’s innovation lab through the beta.gouv.fr program run by DINUM.",
+  "Development, maintenance, and modernization of MesServicesCyber, an open-source French government platform that helps organizations strengthen their cybersecurity practices and comply with the NIS2 Directive.",
+]
+link = "https://messervices.cyber.gouv.fr"
+link_label = "MesServicesCyber"
+highlights = [
+  "Design and develop new features.",
+  "Modernize the software architecture and reduce technical debt.",
+  "Continuously improve code quality, security, and maintainability.",
+  "Optimize CI/CD pipelines.",
+]
+
+[[experience]]
+role = "CTO"
+company = "Seekube"
+period = "Sep 2025 – Jun 2026"
+context = "Full-time · Paris"
+description = [
+  "Defined the company’s technical vision and strategy, with a focus on sustainability, maintainability, and consistent architectural decisions.",
+  "Oversaw software quality and technical debt. Promoted engineering best practices, team communication, and knowledge sharing across engineering and product.",
+]
+
+[[experience]]
+role = "Software Engineer"
+company = "Showroomprivé.com"
+period = "Jan 2025 – Jun 2026"
+context = "Freelance · Bordeaux"
+description = ["Helped development teams improve their engineering practices, adopt DevOps principles, and strengthen their software craftsmanship."]
+
+[[experience]]
+role = "Software Engineer and Technical Manager"
+company = "Ippon Technologies"
+period = "Sep 2020 – Dec 2024"
+context = "Full-time · Bordeaux"
+description = [
+  "Advised and supported client teams, with a focus on software quality and the long-term maintainability of their projects.",
+  "Technical Manager from November 2023. Helped team members settle in at client organizations and within Ippon, and supported their career development.",
+]
+
+[[experience]]
+role = "Full-stack Developer"
+company = "Moonda"
+period = "May 2019 – Aug 2020"
+context = "Full-time · Bordeaux"
+description = ["Designed and built SiteBunch, a multi-site CMS for creating and managing customizable websites."]
+
+[[experience]]
+role = "Entrepreneur"
+company = "Need-IA"
+period = "Oct 2016 – Mar 2019"
+context = "Bordeaux"
+description = ["Built a support network for artificial intelligence projects in France. This work preceded the Villani Report by more than a year."]
+
+[[experience]]
+role = "Self-employed"
+company = "Cédric Prezelin"
+period = "May 2017 – Aug 2018"
+context = "Bordeaux"
+highlights = [
+  "Project management.",
+  "Built an interactive platform for collecting dental health data.",
+  "Analyzed legal issues related to the GDPR.",
+]
+
+[[skills]]
+name = "Languages and frameworks"
+detail = "Rust, TypeScript, NestJS, Express.js"
+
+[[skills]]
+name = "Databases"
+detail = "SQL, MongoDB, PostgreSQL"
+
+[[skills]]
+name = "Infrastructure"
+detail = "Docker, Kubernetes, AWS"
+
+[[skills]]
+name = "APIs"
+detail = "REST, GraphQL, OpenAPI, AWS SDK"
+
+[[skills]]
+name = "Web"
+detail = "React, Angular, RxJS, Redux"
+
+[[skills]]
+name = "Engineering practices"
+detail = "Git, CI/CD, DevOps, Lean"
+
+[[skills]]
+name = "Management"
+detail = "Technical team management, recruiting and interviewing, career goal setting and tracking, annual reviews, and individual coaching"
+
+[[education]]
+name = "IT and Information Systems Specialist"
+school = "Ynov Informatique · Bordeaux"
+period = "Sep 2014 – May 2019"
+
+[[education]]
+name = "General Baccalaureate, Science Track"
+school = "Arnaut Daniel · Ribérac"
+period = "Sep 2011 – Jun 2014"
+
+[[languages]]
+name = "French"
+detail = "Native"
+
+[[languages]]
+name = "English"
+detail = "B2"

@@ -1,0 +1,127 @@
+title = "Ingénieur logiciel"
+location = "Paris, France"
+summary = "Je conçois des logiciels durables, que les équipes peuvent faire évoluer et maintenir dans le temps. La qualité logicielle et la maîtrise de la dette technique guident mes choix. Je privilégie les pratiques éprouvées, le travail d’équipe, le partage de connaissances et la formation continue."
+download = "Télécharger le CV (PDF)"
+navigation = "Langue du CV"
+experience_heading = "Expérience"
+skills_heading = "Compétences"
+education_heading = "Formation"
+languages_heading = "Langues"
+interests_heading = "Centres d’intérêt"
+interests = ["Street workout", "Nutrition", "Musique"]
+
+[[experience]]
+role = "Ingénieur logiciel"
+company = "Direction interministérielle du numérique (DINUM)"
+period = "Juil. 2026 – aujourd’hui"
+context = "Freelance · Paris, à distance"
+description = [
+  "Ingénierie logicielle au sein du laboratoire d’innovation de l’ANSSI, dans le cadre du programme beta.gouv.fr (DINUM).",
+  "Développement, maintenance et modernisation de MesServicesCyber, plateforme gouvernementale open source dédiée au renforcement de la maturité cyber des organisations françaises et à leur accompagnement dans la mise en conformité avec la directive NIS2.",
+]
+link = "https://messervices.cyber.gouv.fr"
+link_label = "MesServicesCyber"
+highlights = [
+  "Conception et développement de nouvelles fonctionnalités.",
+  "Modernisation de l’architecture logicielle et résorption de la dette technique.",
+  "Amélioration continue de la qualité, de la sécurité et de la maintenabilité du code.",
+  "Optimisation des pipelines de CI/CD.",
+]
+
+[[experience]]
+role = "CTO"
+company = "Seekube"
+period = "Sept. 2025 – juin 2026"
+context = "CDI · Paris"
+description = [
+  "Définition de la vision et de la stratégie techniques de l’entreprise, avec une attention particulière portée à la durabilité, à la maintenabilité et à la cohérence des choix d’architecture.",
+  "Pilotage de la qualité logicielle et de la dette technique. Promotion des bonnes pratiques d’ingénierie, de la communication et du partage de connaissances, à la croisée des enjeux techniques et produit.",
+]
+
+[[experience]]
+role = "Ingénieur logiciel système"
+company = "Showroomprivé.com"
+period = "Janv. 2025 – juin 2026"
+context = "Freelance · Bordeaux"
+description = ["Accompagnement des équipes dans l’amélioration continue de leurs pratiques de développement, l’adoption des principes DevOps et le renforcement de leur savoir-faire en software craftsmanship."]
+
+[[experience]]
+role = "Ingénieur logiciel et manager technique"
+company = "Ippon Technologies"
+period = "Sept. 2020 – déc. 2024"
+context = "CDI · Bordeaux"
+description = [
+  "Conseil et renfort auprès d’équipes clientes, avec un souci de qualité logicielle, de maintenabilité et de pérennité des projets.",
+  "Manager technique à partir de novembre 2023. Accompagnement des collaborateurs dans leur intégration chez les clients, au sein d’Ippon et dans leur évolution de carrière.",
+]
+
+[[experience]]
+role = "Développeur full-stack"
+company = "Moonda"
+period = "Mai 2019 – août 2020"
+context = "CDI · Bordeaux"
+description = ["Conception et développement de SiteBunch, un CMS multisite pour créer et gérer des sites web personnalisables."]
+
+[[experience]]
+role = "Création d’entreprise"
+company = "Need-IA"
+period = "Oct. 2016 – mars 2019"
+context = "Bordeaux"
+description = ["Création d’un écosystème d’accompagnement de projets en intelligence artificielle en France. Ces actions ont précédé de plus d’un an le rapport Villani."]
+
+[[experience]]
+role = "Auto-entrepreneur"
+company = "Cédric Prezelin"
+period = "Mai 2017 – août 2018"
+context = "Bordeaux"
+highlights = [
+  "Pilotage de projet.",
+  "Développement d’une plateforme interactive de recueil de données de santé en odontologie.",
+  "Analyse de problématiques juridiques liées au RGPD.",
+]
+
+[[skills]]
+name = "Langages et frameworks"
+detail = "Rust, TypeScript, NestJS, Express.js"
+
+[[skills]]
+name = "Bases de données"
+detail = "SQL, MongoDB, PostgreSQL"
+
+[[skills]]
+name = "Infrastructure"
+detail = "Docker, Kubernetes, AWS"
+
+[[skills]]
+name = "API"
+detail = "REST, GraphQL, OpenAPI, AWS SDK"
+
+[[skills]]
+name = "Web"
+detail = "React, Angular, RxJS, Redux"
+
+[[skills]]
+name = "Pratiques d’ingénierie"
+detail = "Git, CI/CD, DevOps, Lean"
+
+[[skills]]
+name = "Management"
+detail = "Management d’équipe technique, recrutement et entretiens, suivi des objectifs de carrière, entretiens annuels et accompagnement individuel"
+
+[[education]]
+name = "Expert informatique et systèmes d’information"
+school = "Ynov Informatique · Bordeaux"
+period = "Sept. 2014 – mai 2019"
+
+[[education]]
+name = "Baccalauréat général, série scientifique"
+school = "Arnaut Daniel · Ribérac"
+period = "Sept. 2011 – juin 2014"
+
+[[languages]]
+name = "Français"
+detail = "Langue maternelle"
+
+[[languages]]
+name = "Anglais"
+detail = "B2"

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$summary">
+  <title>$name · $title</title>
+  <link rel="alternate" hreflang="fr" href="$fr_url">
+  <link rel="alternate" hreflang="en" href="$en_url">
+  <link rel="stylesheet" href="${root}style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="toolbar">
+      <nav class="language-switch" aria-label="$navigation">
+        <a href="$fr_url" hreflang="fr" lang="fr"$fr_current>FR</a>
+        <a href="$en_url" hreflang="en" lang="en"$en_current>EN</a>
+      </nav>
+      <a class="download" href="$pdf_url" download>
+        <span class="download-icon" aria-hidden="true">↓</span>
+        $download
+      </a>
+    </div>
+
+    <header class="intro">
+      <h1>$name</h1>
+      <p class="role">$title</p>
+      <ul class="contacts">
+        <li>$location</li>
+        <li><a href="mailto:$email">$email</a></li>
+        <li><a href="tel:$phone_href">$phone</a></li>
+      </ul>
+      <p class="summary">$summary</p>
+    </header>
+
+    <main class="details">
+      <section class="experience" aria-labelledby="experience">
+        <h2 id="experience">$experience_heading</h2>
+        $experience
+      </section>
+      <div class="qualifications">
+        <section aria-labelledby="skills">
+          <h2 id="skills">$skills_heading</h2>
+          <dl>$skills</dl>
+        </section>
+        <section aria-labelledby="education">
+          <h2 id="education">$education_heading</h2>
+          $education
+        </section>
+        <section aria-labelledby="languages">
+          <h2 id="languages">$languages_heading</h2>
+          <dl>$languages</dl>
+        </section>
+        <section aria-labelledby="interests">
+          <h2 id="interests">$interests_heading</h2>
+          <p>$interests</p>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
