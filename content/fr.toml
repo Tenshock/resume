@@ -8,7 +8,7 @@ skills_heading = "Compétences"
 education_heading = "Formation"
 languages_heading = "Langues"
 interests_heading = "Centres d’intérêt"
-interests = ["Street workout", "Nutrition", "Musique"]
+interests = ["Callisthénie", "Nutrition"]
 
 [[experience]]
 role = "Ingénieur logiciel"
