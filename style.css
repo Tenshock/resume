@@ -127,6 +127,10 @@ h1 {
   overflow-wrap: anywhere;
 }
 
+.print-contact {
+  display: none;
+}
+
 .summary {
   max-width: 66ch;
   margin-top: 1.25rem;
@@ -255,6 +259,10 @@ dd + dt,
 
   .toolbar {
     display: none;
+  }
+
+  .print-contact {
+    display: list-item;
   }
 
   .intro {
