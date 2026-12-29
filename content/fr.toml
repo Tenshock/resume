@@ -40,8 +40,8 @@ period = "Sept. 2025 – juin 2026"
 context = "CDI · Paris"
 technologies = ["TypeScript", "Node.js", "Koa", "React", "MongoDB", "RabbitMQ", "OpenSearch", "AWS", "Docker", "GitLab CI/CD"]
 description = [
-  "J’ai défini la stratégie technique de Seekube et orienté les choix d’architecture pour faciliter la maintenance du logiciel.",
-  "J’ai piloté le suivi de la qualité du code et de la dette technique, et encouragé le partage des pratiques entre les équipes produit et ingénierie.",
+  "J’ai dirigé une équipe de quatre personnes, assuré la maintenance du produit et défini les orientations techniques de Seekube.",
+  "J’ai centralisé la configuration de l’application et mis en place un gestionnaire de mots de passe pour l’ensemble de l’entreprise.",
 ]
 
 [[experience]]

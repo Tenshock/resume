@@ -40,8 +40,8 @@ period = "Sep 2025 – Jun 2026"
 context = "Full-time · Paris"
 technologies = ["TypeScript", "Node.js", "Koa", "React", "MongoDB", "RabbitMQ", "OpenSearch", "AWS", "Docker", "GitLab CI/CD"]
 description = [
-  "Set Seekube’s technical strategy and guided architecture decisions with long-term maintenance in mind.",
-  "Oversaw code quality and technical debt management. Encouraged product and engineering teams to share their working practices.",
+  "Led a team of four, maintained the product and set Seekube’s technical direction.",
+  "Centralized application configuration and introduced a company-wide password manager.",
 ]
 
 [[experience]]
