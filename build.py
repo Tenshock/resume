@@ -17,7 +17,16 @@ def read_content(name):
         return tomllib.load(source)
 
 
-def render_experience(jobs):
+def render_technologies(technologies, label):
+    if not technologies:
+        return ""
+    return (
+        f'<p class="technologies"><strong>{escape(label)}:</strong> '
+        f'{" · ".join(escape(technology) for technology in technologies)}</p>'
+    )
+
+
+def render_experience(jobs, technologies_label):
     sections = []
     for job in jobs:
         description = [
@@ -30,6 +39,11 @@ def render_experience(jobs):
         if "highlights" in job:
             items = "".join(f"<li>{escape(item)}</li>" for item in job["highlights"])
             description.append(f"<ul>{items}</ul>")
+        technologies = render_technologies(job.get("technologies", []), technologies_label)
+        missions = "".join(
+            render_technologies(mission.get("technologies", []), mission["name"])
+            for mission in job.get("missions", [])
+        )
         sections.append(
             f"""<article class="job">
           <h3>{escape(job["role"])}</h3>
@@ -37,6 +51,7 @@ def render_experience(jobs):
           <p class="metadata">{escape(job["period"])} · {escape(job["context"])}</p>
           <div class="job-description">
             {"".join(description)}
+            {technologies}{missions}
           </div>
         </article>"""
         )
@@ -83,7 +98,7 @@ def render_page(template, lang, contact):
         en_current=' aria-current="page"' if lang == "en" else "",
         phone_href=escape(contact["phone"].replace(" ", "")),
         pdf_url=f"{root}{pdf_name}",
-        experience=render_experience(content["experience"]),
+        experience=render_experience(content["experience"], content["technologies_label"]),
         skills=render_definitions(content["skills"]),
         education=render_education(content["education"]),
         languages=render_definitions(content["languages"]),
