@@ -29,8 +29,9 @@ link = "https://messervices.cyber.gouv.fr"
 link_label = "MesServicesCyber"
 highlights = [
   "Design and build new features.",
-  "Modernize the architecture to reduce technical debt and simplify maintenance.",
-  "Improve code security and optimize CI/CD pipelines.",
+  "Migrate the platform to Svelte 5 and optimize server-side rendering (SSR).",
+  "Improve code security.",
+  "Speed up CI/CD pipelines by 40%.",
 ]
 
 [[experience]]
@@ -40,8 +41,11 @@ period = "Sep 2025 – Jun 2026"
 context = "Full-time · Paris"
 technologies = ["TypeScript", "Node.js", "Koa", "React", "MongoDB", "RabbitMQ", "OpenSearch", "AWS", "Docker", "GitLab CI/CD"]
 description = [
-  "Led a team of four, maintained the product and set Seekube’s technical direction.",
-  "Centralized application configuration and introduced a company-wide password manager.",
+  "Following Seekube’s acquisition, I led a team of four, set the company’s technical direction and maintained the platform.",
+]
+highlights = [
+  "Inventory IT equipment and compile a list of suppliers and service providers.",
+  "Standardize and streamline access permissions for IT equipment and third-party services.",
 ]
 
 [[experience]]
@@ -51,7 +55,10 @@ period = "Jan 2025 – Jun 2025"
 context = "Freelance · Bordeaux"
 technologies = ["TypeScript", "Lua", "C#"]
 description = [
-  "Led workshops on Git and observability for development teams.",
+  "I helped development teams continuously improve their practices, adopt DevOps principles and develop their software craftsmanship skills.",
+]
+highlights = [
+  "Lead workshops on Git and observability.",
 ]
 
 [[experience]]
@@ -66,16 +73,17 @@ description = [
 
 [[experience.missions]]
 name = "RATP Smart Systems"
-description = "Contributed to a new software suite for public transport operations. Built integrations that let buses communicate with traffic signals by radio and count passengers using infrared sensors."
+description = "I contributed to a new software suite for public transport operations. I built two interfaces, one for radio communication between buses and traffic lights and another for counting passengers using infrared sensors."
 technologies = ["Kubernetes", "Rust", "PostgreSQL"]
 
 [[experience.missions]]
 name = "AT Internet"
+description = "I developed and maintained data visualization tools and dashboards."
 technologies = ["TypeScript", "Scala"]
 
 [[experience.missions]]
 name = "TLScontact"
-description = "Developed software that lets governments outsource the administrative processing of visa applications."
+description = "I helped develop an application that enables governments to outsource the administrative processing of visa applications."
 technologies = ["React Native", "Java", "Spring"]
 
 [[experience]]

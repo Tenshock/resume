@@ -29,8 +29,9 @@ link = "https://messervices.cyber.gouv.fr"
 link_label = "MesServicesCyber"
 highlights = [
   "Concevoir et développer de nouvelles fonctionnalités.",
-  "Moderniser l’architecture pour réduire la dette technique et faciliter la maintenance.",
-  "Renforcer la sécurité du code et optimiser les pipelines CI/CD.",
+  "Migrer la plateforme vers Svelte 5 et optimiser le rendu côté serveur (SSR).",
+  "Renforcer la sécurité du code.",
+  "Accélérer de 40 % l’exécution des pipelines CI/CD.",
 ]
 
 [[experience]]
@@ -40,8 +41,11 @@ period = "Sept. 2025 – juin 2026"
 context = "CDI · Paris"
 technologies = ["TypeScript", "Node.js", "Koa", "React", "MongoDB", "RabbitMQ", "OpenSearch", "AWS", "Docker", "GitLab CI/CD"]
 description = [
-  "J’ai dirigé une équipe de quatre personnes, assuré la maintenance du produit et défini les orientations techniques de Seekube.",
-  "J’ai centralisé la configuration de l’application et mis en place un gestionnaire de mots de passe pour l’ensemble de l’entreprise.",
+  "Après le rachat de Seekube, j’ai dirigé une équipe de quatre personnes, défini les orientations techniques de l’entreprise et assuré la maintenance de la plateforme.",
+]
+highlights = [
+  "Dresser l’inventaire du parc informatique et recenser les fournisseurs et prestataires.",
+  "Harmoniser et rationaliser les droits d’accès aux équipements et aux services des fournisseurs et prestataires.",
 ]
 
 [[experience]]
@@ -51,7 +55,10 @@ period = "Janv. 2025 – juin 2025"
 context = "Freelance · Bordeaux"
 technologies = ["TypeScript", "Lua", "C#"]
 description = [
-  "J’ai animé des ateliers sur Git et l’observabilité pour les équipes de développement.",
+  "J’ai accompagné les équipes de développement pour les aider à améliorer en continu leurs pratiques, à adopter les principes DevOps et à approfondir leur maîtrise du software craftsmanship.",
+]
+highlights = [
+  "Animer des ateliers sur Git et l’observabilité.",
 ]
 
 [[experience]]
@@ -71,11 +78,12 @@ technologies = ["Kubernetes", "Rust", "PostgreSQL"]
 
 [[experience.missions]]
 name = "AT Internet"
+description = "J’ai développé et maintenu des outils et des tableaux de bord de visualisation de données."
 technologies = ["TypeScript", "Scala"]
 
 [[experience.missions]]
 name = "TLScontact"
-description = "J’ai développé une application permettant aux gouvernements d’externaliser le traitement administratif des demandes de visa."
+description = "J’ai participé au développement d’une application permettant aux gouvernements d’externaliser le traitement administratif des demandes de visa."
 technologies = ["React Native", "Java", "Spring"]
 
 [[experience]]
