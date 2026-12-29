@@ -47,11 +47,11 @@ description = [
 [[experience]]
 role = "Software Engineer"
 company = "Showroomprivé.com"
-period = "Jan 2025 – Jun 2026"
+period = "Jan 2025 – Jun 2025"
 context = "Freelance · Bordeaux"
 technologies = ["TypeScript", "Lua", "C#"]
 description = [
-  "Helped development teams adopt DevOps practices and improve code quality.",
+  "Led workshops on Git and observability for development teams.",
 ]
 
 [[experience]]
