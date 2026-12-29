@@ -12,6 +12,7 @@ In my view, communication, teamwork, and sharing within the community are key, i
 '''
 download = "Download résumé (PDF)"
 navigation = "Résumé language"
+technologies_label = "Technologies"
 experience_heading = "Experience"
 skills_heading = "Skills"
 education_heading = "Education"
@@ -24,6 +25,7 @@ role = "Software Engineer"
 company = "Direction interministérielle du numérique (DINUM)"
 period = "Jul 2026 – present"
 context = "Freelance · Paris, remote"
+technologies = ["TypeScript", "Node.js", "Express.js", "Svelte", "PostgreSQL", "Vite", "Vitest", "Playwright", "GitHub Actions", "Docker"]
 description = [
   "Software engineering in ANSSI’s innovation lab through the beta.gouv.fr program run by DINUM.",
   "Development, maintenance, and modernization of MesServicesCyber, an open-source French government platform that helps organizations strengthen their cybersecurity practices and comply with the NIS2 Directive.",
@@ -42,6 +44,7 @@ role = "CTO"
 company = "Seekube"
 period = "Sep 2025 – Jun 2026"
 context = "Full-time · Paris"
+technologies = ["TypeScript", "Node.js", "Koa", "React", "MongoDB", "RabbitMQ", "OpenSearch", "AWS", "Docker", "GitLab CI/CD"]
 description = [
   "Defined the company’s technical vision and strategy, with a focus on sustainability, maintainability, and consistent architectural decisions.",
   "Oversaw software quality and technical debt. Promoted engineering best practices, team communication, and knowledge sharing across engineering and product.",
@@ -52,6 +55,7 @@ role = "Software Engineer"
 company = "Showroomprivé.com"
 period = "Jan 2025 – Jun 2026"
 context = "Freelance · Bordeaux"
+technologies = ["TypeScript", "Lua", "C#"]
 description = [
   "Helped development teams improve their engineering practices, adopt DevOps principles, and strengthen their software craftsmanship.",
 ]
@@ -66,11 +70,24 @@ description = [
   "Technical Manager from November 2023. Helped team members settle in at client organizations and within Ippon, and supported their career development.",
 ]
 
+[[experience.missions]]
+name = "RATP Smart Systems"
+technologies = ["Kubernetes", "Rust", "PostgreSQL"]
+
+[[experience.missions]]
+name = "AT Internet"
+technologies = ["TypeScript", "Scala"]
+
+[[experience.missions]]
+name = "TLScontact"
+technologies = ["React Native", "Java", "Spring"]
+
 [[experience]]
 role = "Full-stack Developer"
 company = "Moonda"
 period = "May 2019 – Aug 2020"
 context = "Full-time · Bordeaux"
+technologies = ["Angular", "Node.js", ".NET Core", "OpenID Connect"]
 description = [
   "Designed and built SiteBunch, a multi-site CMS for creating and managing customizable websites.",
 ]
