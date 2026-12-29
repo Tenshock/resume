@@ -1,14 +1,10 @@
-title = "Software Engineer"
+title = "Senior Software Engineer"
 location = "Paris, France"
 resume_url = "https://tenshock.github.io/resume/en/"
 summary = '''
-I am particularly focused on the long-term sustainability of the technical solutions I help shape, and on ensuring they remain maintainable for current and future teams that will work with them.
+I’ve built and maintained web applications since 2019. My experience as a consultant, technical manager and CTO shapes how I approach architecture. I want teams to be able to change their software without taking on unnecessary technical debt.
 
-Software quality and technical debt are at the heart of my professional concerns.
-
-I am constantly seeking to learn best practices and ways to work more efficiently, backed by evidence.
-
-In my view, communication, teamwork, and sharing within the community are key, indispensable tools. In this sense, I consider the ongoing training of teams to be one of the most powerful levers available.
+I focus on sharing knowledge and measuring how changes to engineering practices affect the team’s work.
 '''
 download = "Download résumé (PDF)"
 navigation = "Résumé language"
@@ -27,16 +23,14 @@ period = "Jul 2026 – present"
 context = "Freelance · Paris, remote"
 technologies = ["TypeScript", "Node.js", "Express.js", "Svelte", "PostgreSQL", "Vite", "Vitest", "Playwright", "GitHub Actions", "Docker"]
 description = [
-  "Software engineering in ANSSI’s innovation lab through the beta.gouv.fr program run by DINUM.",
-  "Development, maintenance, and modernization of MesServicesCyber, an open-source French government platform that helps organizations strengthen their cybersecurity practices and comply with the NIS2 Directive.",
+  "I work on MesServicesCyber in ANSSI’s innovation lab through DINUM’s beta.gouv.fr program. This open-source platform helps French organizations improve their cybersecurity practices and comply with the NIS2 Directive.",
 ]
 link = "https://messervices.cyber.gouv.fr"
 link_label = "MesServicesCyber"
 highlights = [
-  "Design and develop new features.",
-  "Modernize the software architecture and reduce technical debt.",
-  "Continuously improve code quality, security, and maintainability.",
-  "Optimize CI/CD pipelines.",
+  "Design and build new features.",
+  "Modernize the architecture to reduce technical debt and simplify maintenance.",
+  "Improve code security and optimize CI/CD pipelines.",
 ]
 
 [[experience]]
@@ -46,8 +40,8 @@ period = "Sep 2025 – Jun 2026"
 context = "Full-time · Paris"
 technologies = ["TypeScript", "Node.js", "Koa", "React", "MongoDB", "RabbitMQ", "OpenSearch", "AWS", "Docker", "GitLab CI/CD"]
 description = [
-  "Defined the company’s technical vision and strategy, with a focus on sustainability, maintainability, and consistent architectural decisions.",
-  "Oversaw software quality and technical debt. Promoted engineering best practices, team communication, and knowledge sharing across engineering and product.",
+  "Set Seekube’s technical strategy and guided architecture decisions with long-term maintenance in mind.",
+  "Oversaw code quality and technical debt management. Encouraged product and engineering teams to share their working practices.",
 ]
 
 [[experience]]
@@ -57,7 +51,7 @@ period = "Jan 2025 – Jun 2026"
 context = "Freelance · Bordeaux"
 technologies = ["TypeScript", "Lua", "C#"]
 description = [
-  "Helped development teams improve their engineering practices, adopt DevOps principles, and strengthen their software craftsmanship.",
+  "Helped development teams adopt DevOps practices and improve code quality.",
 ]
 
 [[experience]]
@@ -66,8 +60,8 @@ company = "Ippon Technologies"
 period = "Sep 2020 – Dec 2024"
 context = "Full-time · Bordeaux"
 description = [
-  "Advised and supported client teams, with a focus on software quality and the long-term maintainability of their projects.",
-  "Technical Manager from November 2023. Helped team members settle in at client organizations and within Ippon, and supported their career development.",
+  "Advised client teams on code quality and worked alongside them to develop maintainable software.",
+  "Took on technical management responsibilities in November 2023, helping engineers settle into Ippon and their client teams and supporting their career development.",
 ]
 
 [[experience.missions]]
@@ -93,42 +87,45 @@ description = [
 ]
 
 [[skills]]
-name = "Languages and frameworks"
-detail = "Rust, TypeScript, NestJS, Express.js"
+name = "Languages"
+detail = "TypeScript, Rust, SQL"
 
 [[skills]]
-name = "Databases"
-detail = "SQL, MongoDB, PostgreSQL"
+name = "Backend"
+detail = "Node.js, Express.js, NestJS, Koa"
 
 [[skills]]
-name = "Infrastructure"
-detail = "Docker, Kubernetes, AWS"
+name = "Frontend"
+detail = "Svelte, React, Angular, RxJS, Redux"
 
 [[skills]]
 name = "APIs"
-detail = "REST, GraphQL, OpenAPI, AWS SDK"
+detail = "REST, GraphQL, OpenAPI"
 
 [[skills]]
-name = "Web"
-detail = "React, Angular, RxJS, Redux"
+name = "Data and messaging"
+detail = "PostgreSQL, MongoDB, OpenSearch, RabbitMQ"
 
 [[skills]]
-name = "Engineering practices"
+name = "Infrastructure"
+detail = "Docker, Kubernetes, AWS, AWS SDK"
+
+[[skills]]
+name = "Testing"
+detail = "Vitest, Playwright"
+
+[[skills]]
+name = "Tools and practices"
 detail = "Git, CI/CD, DevOps, Lean"
 
 [[skills]]
-name = "Management"
-detail = "Technical team management, recruiting and interviewing, career goal setting and tracking, annual reviews, and individual coaching"
+name = "Leadership"
+detail = "Team management, hiring, performance reviews, career planning and individual coaching"
 
 [[education]]
 name = "IT and Information Systems Specialist"
 school = "Ynov Informatique · Bordeaux"
 period = "Sep 2014 – May 2019"
-
-[[education]]
-name = "General Baccalaureate, Science Track"
-school = "Arnaut Daniel · Ribérac"
-period = "Sep 2011 – Jun 2014"
 
 [[languages]]
 name = "French"
