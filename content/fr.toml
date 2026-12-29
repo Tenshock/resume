@@ -47,11 +47,11 @@ description = [
 [[experience]]
 role = "Ingénieur logiciel système"
 company = "Showroomprivé.com"
-period = "Janv. 2025 – juin 2026"
+period = "Janv. 2025 – juin 2025"
 context = "Freelance · Bordeaux"
 technologies = ["TypeScript", "Lua", "C#"]
 description = [
-  "J’ai accompagné les équipes de développement dans l’adoption des pratiques DevOps et l’amélioration de la qualité du code.",
+  "J’ai animé des ateliers sur Git et l’observabilité pour les équipes de développement.",
 ]
 
 [[experience]]
