@@ -18,7 +18,7 @@ skills_heading = "Skills"
 education_heading = "Education"
 languages_heading = "Languages"
 interests_heading = "Interests"
-interests = ["Street workout", "Nutrition"]
+interests = ["Street workout", "Nutrition", "Fashion"]
 
 [[experience]]
 role = "Software Engineer"
