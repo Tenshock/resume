@@ -4,7 +4,7 @@ The French résumé opens at the site root and the English version at `en/`. Eac
 
 ## Edit and preview
 
-Edit `content/fr.toml`, `content/en.toml`, and the shared contact details in `content/contact.toml`. The two pages share `template.html` and `style.css`, including the print styles. Add an optional `technologies` array to an experience; for consulting work, use `[[experience.missions]]` entries with a `name` and a `technologies` array.
+Edit `content/fr.toml`, `content/en.toml`, and the shared contact details in `content/contact.toml`. The two pages share `template.html` and `style.css`, including the print styles. Add an optional `technologies` array to an experience; for consulting work, use `[[experience.missions]]` entries with a `name`, an optional `description` string, and a `technologies` array.
 
 Build with Python 3.11+ and Chrome or Chromium installed.
 
