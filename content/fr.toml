@@ -66,6 +66,7 @@ description = [
 
 [[experience.missions]]
 name = "RATP Smart Systems"
+description = "J’ai contribué au développement d’une nouvelle suite logicielle pour l’exploitation des réseaux de transport public. J’ai développé deux interfaces, l’une pour la communication radio entre les bus et les carrefours à feux, l’autre pour le comptage des voyageurs par capteurs infrarouges."
 technologies = ["Kubernetes", "Rust", "PostgreSQL"]
 
 [[experience.missions]]
@@ -74,6 +75,7 @@ technologies = ["TypeScript", "Scala"]
 
 [[experience.missions]]
 name = "TLScontact"
+description = "J’ai développé une application permettant aux gouvernements d’externaliser le traitement administratif des demandes de visa."
 technologies = ["React Native", "Java", "Spring"]
 
 [[experience]]

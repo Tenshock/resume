@@ -42,6 +42,7 @@ def render_experience(jobs, technologies_label):
         technologies = render_technologies(job.get("technologies", []), technologies_label)
         missions = "".join(
             render_technologies(mission.get("technologies", []), mission["name"])
+            + (f"<p>{escape(mission['description'])}</p>" if mission.get("description") else "")
             for mission in job.get("missions", [])
         )
         sections.append(
