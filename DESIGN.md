@@ -7,6 +7,7 @@ colors:
   ink: "#192b28"
   muted: "#4a605b"
   accent: "#205a4b"
+  active: "#e5eee8"
   line: "#d7dfd8"
 ---
 
@@ -16,7 +17,7 @@ Une feuille centrée de 71rem maximum, avec une bordure supérieure verte de 5px
 
 ## Colors
 
-Utiliser ink pour le texte, muted pour les informations secondaires, accent pour les liens et line pour les séparateurs. À l’impression, le fond devient blanc.
+Utiliser ink pour le texte, muted pour les informations secondaires, accent pour les liens, active pour la langue sélectionnée et line pour les séparateurs. À l’impression, le fond devient blanc.
 
 ## Typography
 
