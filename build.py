@@ -22,7 +22,7 @@ def render_technologies(technologies, label):
         return ""
     return (
         f'<p class="technologies"><strong>{escape(label)}:</strong> '
-        f'{" · ".join(f"<span>{escape(technology)}</span>" for technology in technologies)}</p>'
+        f'{" ".join(f"<span>{escape(technology)}</span>" for technology in technologies)}</p>'
     )
 
 

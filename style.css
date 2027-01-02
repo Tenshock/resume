@@ -78,6 +78,8 @@ a:focus-visible {
 
 .language-switch a[aria-current="page"] {
   background: var(--active);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
 }
 
 .language-switch a:hover,
@@ -196,6 +198,10 @@ h3 {
 }
 
 .job-description .technologies {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.85em;
+  overflow: clip;
   margin-top: 0.4rem;
   color: var(--muted);
   font-size: 0.875rem;
@@ -206,8 +212,16 @@ h3 {
 }
 
 .technologies span {
-  display: inline-block;
-  max-width: 100%;
+  position: relative;
+}
+
+/* Clip the separator when the technology starts a new line. */
+.technologies span + span::before {
+  content: "·";
+  position: absolute;
+  right: 100%;
+  width: 0.85em;
+  text-align: center;
 }
 
 .job-description li + li {
@@ -355,7 +369,13 @@ dd + dt,
 
   .job + .job {
     margin-top: 0.65rem;
-    padding-top: 0.65rem;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .job:has(+ .job) {
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--line);
   }
 
   .job-description {
